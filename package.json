@@ -119,6 +119,11 @@
           ]
         }
       ]
+    },
+    "borderWords": {
+      "vendor": [],
+      "domain": [],
+      "reason": "This connector owns no word that core's border checks match today."
     }
   }
 }
