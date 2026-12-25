@@ -127,6 +127,7 @@
       "domain": []
     },
     "mcpPrimitivePrefixes": ["apify_"],
-    "connectionKeys": ["apify"]
+    "connectionKeys": ["apify"],
+    "installationWideConnectionKeys": ["apify"]
   }
 }
